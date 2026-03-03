@@ -1,2 +1,2 @@
 # Classroom
-I'm studing second year civil engineering  at AURCM
+I'm studing second year civil engineering
